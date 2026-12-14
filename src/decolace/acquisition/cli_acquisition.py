@@ -149,7 +149,7 @@ def set_aa_state_abort(
     session_o = load_session(name, directory)
     for i, aa in enumerate(session_o.active_grid.acquisition_areas):
         if i == id:
-            aa.state.aborted = False
+            aa.state.aborted = True
             aa.write_to_disk()
         print(aa.state.aborted)
 
